@@ -47,6 +47,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Milé Design](https://miledesign.es) | Moda femenina con diseño propio y firmas seleccionadas | Palencia | €€ |
 | [Minimalism](https://minimalismbrand.com) | Básicos sostenibles sin logo, de algodón orgánico y lana reciclada | Madrid | €€ |
 | [Miso](https://misosocks.com/) | Calcetines de lana, algodón y brillo con colores mediterráneos | Burgos | € |
+| [Natalia Però](https://peroatelier.com/) | Moda de mujer de autor, diseñada en Madrid y hecha en España. | Madrid | €€€ |
 | [OLD'S](https://oldsspain.com/) | Ropa clásica de hombre con diseños atemporales | Madrid | €€ |
 | [Oobuka](https://www.oobuka.com/) | Bolsos, mochilas y accesorios de piel hechos a mano | Valencia | €€€ |
 | [Parenzo](https://www.parenzo.es) | Bolsos de piel hechos a mano por artesanos de Ubrique | Ubrique, Cádiz | €€€ |
@@ -158,6 +159,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Margui Brand](https://marguibrand.com) | Joyas mediterráneas hechas a mano una a una | Málaga | €€ |
 | [Mitumi](https://mitumijoyas.com/) | Pendientes de diseño propio superligeros y coloridos | Valencia | €€ |
 | [Paula Yera](https://paulayera.com) | Joyería de autor en plata con piedras en bruto | Zaragoza | €€ |
+| [Pipía](https://pipia.es/) | Pendientes, collares, pulseras y accesorios con diseño propio. | Alcobendas, Madrid | € |
 | [Riera Joies](https://www.rierajoies.com) | Joyas de plata con vidrio de mar, hechas a mano | Menorca | €€ |
 | [Segarra Joyeros](https://segarrajoyeros.com) | Joyería familiar desde 1939 con piezas por encargo hechas a mano | Valencia | €€€ |
 | [Srta. Bolitas](https://www.srtabolitas.com) | Collares, pulseras y pendientes hechos a mano con piedras naturales y cristal, y atrapaluces para la ventana | Barcelona | € |
@@ -192,6 +194,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Bitxo Bola](https://bitxobola.com) | Ropa infantil de algodón ecológico hecha en su tienda-taller | Bilbao, Bizkaia | €€ |
 | [Grapat](https://shop.grapat.eu/es/inicio) | Juguetes de madera pintados a mano para jugar imaginando | Girona | € |
 | [Mamitis](https://www.mamitis.es) | Ropa de bebé y peleles personalizados, cosidos en España | Barcelona | €€ |
+| [Molis&Co](https://www.molisandco.com/) | Sacos de dormir, pijamas manta y textil para bebés. | Barcelona | €€ |
 | [Monatabu](https://monatabu.es) | Muñecas de trapo y de apego cosidas en taller familiar | San Cristóbal de Segovia | € |
 | [Petita Guilla](https://petitaguilla.com) | Juguetes de madera pintados a mano en taller familiar | Sant Hilari Sacalm, Girona | €€ |
 | [Toca Jugar Madera](https://tocajugarmadera.es) | Juegos artesanales de madera para jugar en familia y al aire libre | España | €€ |
