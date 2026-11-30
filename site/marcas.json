@@ -413,16 +413,6 @@
       "imagen": "img/suagongo.jpg"
     },
     {
-      "id": "sepiia",
-      "nombre": "Sepiia",
-      "web": "https://sepiia.com",
-      "categoria": "Moda y complementos",
-      "descripcion": "Ropa inteligente que no se mancha, no se arruga ni huele",
-      "origen": "Madrid",
-      "precio": "€€€",
-      "imagen": "img/sepiia.jpg"
-    },
-    {
       "id": "miso",
       "nombre": "Miso",
       "web": "https://misosocks.com/",
