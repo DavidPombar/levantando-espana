@@ -53,6 +53,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Parenzo](https://www.parenzo.es) | Bolsos de piel hechos a mano por artesanos de Ubrique | Ubrique, Cádiz | €€€ |
 | [Puru Remangu](https://pururemangu.com/) | Sudaderas, camisetas y gorros con identidad asturiana | Gijón, Asturias | €€ |
 | [Qosmic](https://qosmicbrand.com) | Bolsos y accesorios atemporales de piel vegana de uva | Alcobendas, Madrid | €€€ |
+| [Roca Mood](https://www.rocamood.com/) | Moda de mujer diseñada y producida en España con tejidos naturales. | Escalona, Toledo | €€€ |
 | [Romualda](https://romualda.es) | Sombreros reversibles con estampados pintados a mano | Madrid | €€ |
 | [Sepiia](https://sepiia.com) | Ropa inteligente que no se mancha, no se arruga ni huele | Madrid | €€€ |
 | [Sutran Technology](https://sutrantechnology.com) | Camisetas y camisas antisudor y antiolor con tecnología patentada | Cabrera de Mar, Barcelona | €€ |
@@ -81,7 +82,9 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Mínima Organics](https://www.minimaorganics.com) | Pasta de dientes en polvo e higiene dental sin residuos | Barcelona | € |
 | [Natvral Lavde](https://natvral-lavde.com) | Dermocosmética natural con probióticos: sérums, brumas y tratamientos faciales y corporales | Elche, Alicante | €€ |
 | [Ownia Cosmetics](https://owniacosmetics.com/) | Cosmética facial para piel sensible basada en el microbioma | Madrid | €€ |
+| [Propol·mel](https://www.propolisnatural.es/) | Cosmética y complementos artesanales elaborados con propóleo natural. | Els Pallaresos, Tarragona | € |
 | [Salad Code](https://www.saladcode.com) | Cosmética vegana con superalimentos: aguacate, espinaca o kiwi | España | €€ |
+| [SIIL](https://getsiil.com/) | Cuidado capilar natural contra la caída del pelo, hecho en España. | Olloki, Navarra | €€ |
 | [Såper](https://www.saper.es) | Cosmética ecológica certificada y vegana: sérums y cremas faciales para piel sensible, hechos en su laboratorio | Uceda, Guadalajara | €€ |
 
 ## 🏠 Hogar y decoración
@@ -116,6 +119,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 
 | Marca | Qué hacen | Origen | Precio |
 |---|---|---|---|
+| [Begibe](https://begibe.com/) | Café, tés, infusiones y miel desde un pueblo de Guadalajara. | La Puerta, Guadalajara | € |
 | [Canigooil](https://www.canigooil.com/) | Aceites aromatizados, salsas y confituras del Empordà | Agullana, Girona | € |
 | [Capa Cárdena](https://capacardena.com) | Carne de vaca morucha de ganadería regenerativa propia | Carrascal del Obispo, Salamanca | €€ |
 | [Casa de Mendoza](https://casademendoza.es/) | Aceite de oliva virgen extra ecológico de una finca manchega | Socuéllamos, Ciudad Real | € |
@@ -133,6 +137,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Legumbres Espino](https://legumbresespino.com/) | Garbanzos, lentejas y alubias cultivados en su propia finca | Espino de la Orbada, Salamanca | € |
 | [Miradorio](https://miradorio.com) | Bodega familiar: vinos blancos de la costa cántabra y catas | Ruiloba, Cantabria | € |
 | [Quesos Lavega](https://www.quesoslavega.com) | Quesos artesanos de oveja y vaca con leche de Castilla y León | Moslares de la Vega, Palencia | € |
+| [San Jorge Café](https://sanjorge.cafe/) | Café de especialidad tostado en Aragón, en grano o molido. | El Burgo de Ebro, Zaragoza | € |
 | [Senzia](https://www.senzianatural.com/) | Caldo de huesos de vacuno deshidratado, original y golden | Soria | € |
 | [Señorío de Montanera](https://tienda.senorio.es) | Jamón y embutidos ibéricos de bellota de la dehesa extremeña | Badajoz | €€€ |
 | [Sotofermoso](https://sotofermoso.es/) | Aceite de oliva virgen extra premium de cultivo biodinámico | Madrid | €€ |
@@ -226,6 +231,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Alfonso Postigo](https://shop.alfonso-postigo.com/) | Collages originales hechos a mano con recortes fotográficos | Logroño, La Rioja | €€€ |
 | [Braggs](https://braggs3d.com/) | Boquillas personalizadas para instrumentos de viento impresas en 3D | Murcia | €€ |
 | [dLana](https://dlana.es) | Lana merina española para tejer, hilada en su propio taller | Arroyo de Cuéllar, Segovia | € |
+| [Ebiotec](https://ebiotec.com/) | Complementos alimenticios liofilizados fabricados y envasados en Galicia. | Bergondo, A Coruña | €€ |
 | [Secco](https://seccobrand.com) | Palas de pádel de carbono hechas a mano en España | Toledo | €€€ |
 | [TColors](https://tcolors.net/) | Pinturas para manualidades de una cooperativa de inclusión laboral | Barcelona | € |
 | [Teresa Rossell](https://www.instagram.com/teresarossell.artis/) | Ilustraciones originales a lápiz y tinta de flores y santos | Santillana del Mar, Cantabria | €€ |
