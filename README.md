@@ -55,7 +55,6 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Qosmic](https://qosmicbrand.com) | Bolsos y accesorios atemporales de piel vegana de uva | Alcobendas, Madrid | €€€ |
 | [Roca Mood](https://www.rocamood.com/) | Moda de mujer diseñada y producida en España con tejidos naturales. | Escalona, Toledo | €€€ |
 | [Romualda](https://romualda.es) | Sombreros reversibles con estampados pintados a mano | Madrid | €€ |
-| [Sepiia](https://sepiia.com) | Ropa inteligente que no se mancha, no se arruga ni huele | Madrid | €€€ |
 | [Sutran Technology](https://sutrantechnology.com) | Camisetas y camisas antisudor y antiolor con tecnología patentada | Cabrera de Mar, Barcelona | €€ |
 | [Tiwel](https://tiwel.es) | Ropa streetwear y casual con su icónico peón de ajedrez | San Fernando de Henares, Madrid | €€ |
 | [Vocco](https://www.voccoatelier.com) | Bolsas de viaje de lino natural, diseñadas y cosidas a mano | Barcelona | €€€ |
