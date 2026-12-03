@@ -118,6 +118,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 
 | Marca | Qué hacen | Origen | Precio |
 |---|---|---|---|
+| [Bastinazo](https://bastinazobox.com/) | Cajas con atún, quesos, manzanilla y regañás de pequeños productores gaditanos | Cádiz, Cádiz | €€ |
 | [Begibe](https://begibe.com/) | Café, tés, infusiones y miel desde un pueblo de Guadalajara. | La Puerta, Guadalajara | € |
 | [Canigooil](https://www.canigooil.com/) | Aceites aromatizados, salsas y confituras del Empordà | Agullana, Girona | € |
 | [Capa Cárdena](https://capacardena.com) | Carne de vaca morucha de ganadería regenerativa propia | Carrascal del Obispo, Salamanca | €€ |
