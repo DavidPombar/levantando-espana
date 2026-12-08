@@ -29,8 +29,11 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 
 | Marca | Qué hacen | Origen | Precio |
 |---|---|---|---|
+| [Almare](https://almarehandmade.com) | Bolsos y fajines artesanales hechos bajo demanda | Vera, Almería | €€ |
+| [Ardea](https://ardea.es) | Pañuelos de seda y bolsos inspirados en el paisaje de Cantabria | Ruesga, Cantabria | €€€ |
 | [Aziza Puch](https://azizapuch.com/) | Pañuelos y fulares de seda natural pintados a mano | Meano, Navarra | €€ |
 | [Capitán Denim](https://capitandenim.com) | Vaqueros sostenibles fabricados en su propia fábrica de Albacete | Madrigueras, Albacete | €€ |
+| [CIRCU](https://circu.es) | Bikinis y ropa circular con colores del Mediterráneo | Alicante | € |
 | [Clotsy](https://www.clotsybrand.com) | Ropa y calzado sostenible y vegano de producción local | Castellón | €€€ |
 | [Companion Denim](https://companiondenim.com) | Vaqueros a medida de tela selvedge, hechos en su taller | Barcelona | €€€ |
 | [Crabs Company](https://crabscompany.com) | Bañadores estampados de fantasía, camisetas y gorras para el verano | Mallorca | €€ |
@@ -40,13 +43,16 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Gamuza](https://gamuzacraft.com) | Bolsos y objetos de cuero hechos con pieles que la industria descarta | España | €€ |
 | [Herencia Handmade](https://www.instagram.com/herencia_handmadewithlove/) | Chales y prendas de croché tejidas a mano por encargo | España | €€ |
 | [Huemul Leather](https://www.huemulleather.com) | Bolsos de cuero de curtido vegetal hechos en su taller | Mallorca | €€€ |
+| [La Bien Hecha](https://www.labienhecha.com) | Bolsos y accesorios de piel hechos a mano en Málaga | Málaga | €€€ |
 | [La Madreña Moderna](https://lamadrenamoderna.com) | Camisetas y sudaderas ilustradas con fauna ibérica, hechas a mano | España | €€ |
 | [Laagam](https://laagam.com) | Moda femenina atemporal: bolsos, abrigos y punto | Barcelona | €€€ |
 | [Laia Alen](https://www.laiaalen.com) | Bolsos y punto de colores, horas de trabajo artesanal por pieza | Cataluña | €€€ |
 | [Lantana Atelier](https://www.lantanaatelier.com) | Bikinis reversibles de nailon regenerado, hechos en fábricas familiares españolas | Alicante | €€ |
+| [Leandra Bags](https://www.leandrabrand.com) | Bolsos de piel atemporales fabricados artesanalmente en Ubrique | Ubrique, Cádiz | €€€ |
 | [Milé Design](https://miledesign.es) | Moda femenina con diseño propio y firmas seleccionadas | Palencia | €€ |
 | [Minimalism](https://minimalismbrand.com) | Básicos sostenibles sin logo, de algodón orgánico y lana reciclada | Madrid | €€ |
 | [Miso](https://misosocks.com/) | Calcetines de lana, algodón y brillo con colores mediterráneos | Burgos | € |
+| [MOC Studio](https://moc-studio.com) | Moda de mujer atemporal con tejidos naturales, en series cortas | Madrid | €€€ |
 | [Natalia Però](https://peroatelier.com/) | Moda de mujer de autor, diseñada en Madrid y hecha en España. | Madrid | €€€ |
 | [OLD'S](https://oldsspain.com/) | Ropa clásica de hombre con diseños atemporales | Madrid | €€ |
 | [Oobuka](https://www.oobuka.com/) | Bolsos, mochilas y accesorios de piel hechos a mano | Valencia | €€€ |
@@ -57,6 +63,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Romualda](https://romualda.es) | Sombreros reversibles con estampados pintados a mano | Madrid | €€ |
 | [Sutran Technology](https://sutrantechnology.com) | Camisetas y camisas antisudor y antiolor con tecnología patentada | Cabrera de Mar, Barcelona | €€ |
 | [Tiwel](https://tiwel.es) | Ropa streetwear y casual con su icónico peón de ajedrez | San Fernando de Henares, Madrid | €€ |
+| [Vanó Studio](https://vano-studio.com) | Vestidos de ocasión de aire parisino, cosidos en un taller madrileño | Madrid | €€€ |
 | [Vocco](https://www.voccoatelier.com) | Bolsas de viaje de lino natural, diseñadas y cosidas a mano | Barcelona | €€€ |
 | [Wool4Life](https://wool4.life/) | Jerséis, gorros y conjuntos de lana merina trashumante local | Mota del Cuervo, Cuenca | €€€ |
 | [Zahati](https://zahati.com) | Sombreros y bolsos de paja de trigo trenzada a mano | Gata de Gorgos, Alicante | €€ |
@@ -65,6 +72,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 
 | Marca | Qué hacen | Origen | Precio |
 |---|---|---|---|
+| [Abella Biocosmética](https://www.abella.bio) | Cosmética sólida y ecológica hecha en un pueblo del Somontano | Bierge, Huesca | € |
 | [Alma Secret](https://www.almasecret.com) | Cosmética natural y ecológica que fabrican ellos mismos | Librilla, Murcia | € |
 | [Banbu](https://banbu.es) | Cosmética sólida, vegana y sin plástico, certificada ecológica | Torrelavega, Cantabria | € |
 | [Dehesia](https://dehesia.com) | Cosmética BIO con plantas medicinales de la dehesa extremeña | Cáceres | € |
@@ -73,6 +81,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [IDEimperfecta](https://www.ideimperfecta.com) | Cosmética natural, sólida y artesana hecha en Valladolid | Valladolid | € |
 | [Jabonalia](https://jabonalia.es) | Jabones y champús sólidos artesanos, sin plásticos | Barcelona | € |
 | [Labei](https://labeisosmetics.com) | Cosmética natural y sostenible desarrollada en su propio laboratorio | Oiartzun, Gipuzkoa | €€€ |
+| [LICO Cosmetics](https://licocosmetics.com) | Sérums y tratamientos para piel, cejas y pestañas formulados en Sevilla | Sevilla | €€ |
 | [Luisa](https://weareluisa.com) | Un limpiador de doble limpieza con hierba luisa y enzimas de papaya, vegano y pensado para simplificar la rutina | Allariz, Ourense | €€ |
 | [MAAR](https://maarfragrances.com) | Perfumes naturales y cosmética a base de algas marinas | Vila-seca, Tarragona | €€ |
 | [Maminat](https://maminat.com) | Cosmética natural y ecológica con recargas para reducir envases | Valencia | € |
@@ -93,6 +102,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Adarbakar](https://adarbakar.com) | Piezas únicas de cerámica hechas a mano: vajilla, lámparas y objetos | Barcelona | €€€ |
 | [Alex Frosum](https://alexfrosum.com) | Vidrio soplado a mano en su taller: copas, jarras y jarrones | Barcelona | €€€ |
 | [ArteMesa](https://artemesa.es) | Vajilla de cerámica artesanal hecha a mano, pieza a pieza | España | €€ |
+| [Añino Merina](https://aninomerina.com) | Mantas, prendas y calzado de lana merina extremeña | Castuera, Badajoz | €€€ |
 | [Book & Glow](https://bookandglow.com) | Velas aromáticas veganas vertidas a mano una a una | San Sebastián, Gipuzkoa | € |
 | [Centro Cerámico Talavera](https://www.ceramicatalavera.es) | Cerámica artesanal de Talavera hecha en su taller desde 1992 | Talavera de la Reina, Toledo | €€€ |
 | [Cocol](https://cocolmadrid.es) | Artesanía tradicional española reinterpretada: cerámica, botijos, abanicos y cestería | Madrid | €€ |
@@ -152,6 +162,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Antiqüa](https://antiqua.store) | Joyería en oro de 18 quilates y piedras preciosas | Madrid | €€€ |
 | [Bangoloti](https://bangoloti.com/) | Alta bisutería de collares y gargantillas hecha en Málaga | Málaga | €€ |
 | [El Silencio de las Flores](https://www.instagram.com/elsilenciodelasfloress/) | Joyas y regalos hechos a mano con flores naturales | España | € |
+| [Hanalima](https://hanalima.es) | Pendientes artesanales de arcilla polimérica y resina, llenos de color | Córdoba | € |
 | [Ikkelele](https://ikkelele.com) | Joyas únicas de inspiración étnica, hechas a mano | Elche, Alicante | €€ |
 | [Juia Jewels](https://juiajewels.com) | Joyería ética en plata y oro Fairmined, hecha en su taller de Sant Andreu | Barcelona | €€€ |
 | [Kett](https://www.kettbrand.com) | Collares de piedras y abalorios hechos a mano | España | €€ |
@@ -162,15 +173,18 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Mar Montenegro](https://marmontenegro.com) | Joyas de porcelana hechas a mano | España | €€ |
 | [Margui Brand](https://marguibrand.com) | Joyas mediterráneas hechas a mano una a una | Málaga | €€ |
 | [Mitumi](https://mitumijoyas.com/) | Pendientes de diseño propio superligeros y coloridos | Valencia | €€ |
+| [Nos Une](https://nosune.es) | Joyas de formas orgánicas modeladas y pulidas a mano | Valencia | €€€ |
 | [Paula Yera](https://paulayera.com) | Joyería de autor en plata con piedras en bruto | Zaragoza | €€ |
 | [Pipía](https://pipia.es/) | Pendientes, collares, pulseras y accesorios con diseño propio. | Alcobendas, Madrid | € |
 | [Riera Joies](https://www.rierajoies.com) | Joyas de plata con vidrio de mar, hechas a mano | Menorca | €€ |
+| [Rígido](https://rigidojewelry.com) | Joyería contemporánea modelada en cera y hecha en Galicia | A Coruña | €€€ |
 | [Segarra Joyeros](https://segarrajoyeros.com) | Joyería familiar desde 1939 con piezas por encargo hechas a mano | Valencia | €€€ |
 | [Srta. Bolitas](https://www.srtabolitas.com) | Collares, pulseras y pendientes hechos a mano con piedras naturales y cristal, y atrapaluces para la ventana | Barcelona | € |
 | [Suagongo](https://suagongo.com) | Joyería contemporánea impresa en 3D en su propio estudio | Galicia | €€ |
 | [The Ink](https://theink.es) | Joyas artesanales de plata hechas a mano a la cera perdida | Madrid | €€€ |
 | [Trepillé](https://www.trepille.com) | Joyas y accesorios de autor hechos pieza a pieza | Bigues i Riells, Barcelona | €€ |
 | [Virago Jewels](https://www.viragojewelshop.com/) | Pendientes y collares de arcilla y cerámica hechos a mano | Pueblo Nuevo de Guadiaro, Cádiz | € |
+| [Yolié](https://yoliejewelry.com) | Joyería mediterránea hecha con talleres artesanos familiares | Alicante | €€€ |
 | [Émolo](https://www.emolo.es) | Bisutería artesanal en latón, perlas y cerámica esmaltada | El Palmar, Murcia | €€ |
 
 ## 👟 Calzado
@@ -185,9 +199,13 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [MaTeS](https://www.mates.cat/) | Zapatillas deportivas artesanas cosidas en Sants desde 1947 | Barcelona | €€€ |
 | [Mibo](https://www.abarcasmenorquinas.com) | Avarcas menorquinas hechas en la isla desde 1998 | Es Migjorn Gran, Menorca | €€ |
 | [Micuir](https://micuir.com) | Botas y zapatos de piel hechos a mano, diseñados por Elena Peña | Madrid | €€€ |
+| [Mimarell](https://www.mimarell.com) | Zapatos de mujer elegantes pensados para llevar plantillas | Barcelona | €€€ |
+| [MU the Brand](https://muthebrandstore.com) | Sneakers unisex minimalistas hechas en un taller familiar de Elche | Elche, Alicante | €€€ |
 | [Naguisa](https://naguisa.com) | Zapatos y alpargatas de mujer con suela de yute | Sant Just Desvern, Barcelona | €€€ |
+| [P. Monjo](https://pepmonjo.com) | Calzado de autor con la tradición zapatera de Menorca | Ciutadella, Menorca | €€€ |
 | [Pitusas](https://www.pitusas.es) | Alpargatas y espadrilles hechas a mano | España | €€ |
 | [Pompeii](https://pompeiibrand.com) | Zapatillas y ropa de streetwear refinado nacidas en Madrid | Madrid | €€€ |
+| [Sambas The Bambas](https://sambasthebambas.com) | Calzado barefoot diseñado en Granada y fabricado en Elche | Granada | €€€ |
 | [Shuu](https://www.shuubarefoot.com) | Calzado barefoot elegante hecho a mano en España | Valencia | €€€ |
 | [Timpers](https://www.timpersbrand.com) | Zapatillas diseñadas por personas ciegas | Valencia | €€ |
 
