@@ -38,6 +38,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Companion Denim](https://companiondenim.com) | Vaqueros a medida de tela selvedge, hechos en su taller | Barcelona | €€€ |
 | [Crabs Company](https://crabscompany.com) | Bañadores estampados de fantasía, camisetas y gorras para el verano | Mallorca | €€ |
 | [Edmmond Studios](https://edmmond.com) | Básicos masculinos contemporáneos pensados para durar | Madrid | €€€ |
+| [Elisa Muresan](https://elisamuresan.com/) | Moda de mujer de algodón orgánico, hecha pieza a pieza en Zaragoza | Zaragoza | €€ |
 | [Flowel](https://flowelbrand.com/) | Toallas y pareos de playa con materiales reciclados | Alicante | € |
 | [Félix de Martín](https://www.felixdemartin.com) | Sombreros, turbantes y tocados hechos a mano en su taller, para novia, invitada y hombre | Ourense | €€€ |
 | [Gamuza](https://gamuzacraft.com) | Bolsos y objetos de cuero hechos con pieles que la industria descarta | España | €€ |
@@ -86,7 +87,6 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [MAAR](https://maarfragrances.com) | Perfumes naturales y cosmética a base de algas marinas | Vila-seca, Tarragona | €€ |
 | [Maminat](https://maminat.com) | Cosmética natural y ecológica con recargas para reducir envases | Valencia | € |
 | [Matarrania](https://matarrania.com) | Cosmética ecológica certificada 100 % bio y de kilómetro cero | Peñarroya de Tastavins, Teruel | € |
-| [Milagritos](https://milagritos.store) | Velas de soja y coco hechas a mano, con caja regalo | Barcelona | € |
 | [Mínima Organics](https://www.minimaorganics.com) | Pasta de dientes en polvo e higiene dental sin residuos | Barcelona | € |
 | [Natvral Lavde](https://natvral-lavde.com) | Dermocosmética natural con probióticos: sérums, brumas y tratamientos faciales y corporales | Elche, Alicante | €€ |
 | [Ownia Cosmetics](https://owniacosmetics.com/) | Cosmética facial para piel sensible basada en el microbioma | Madrid | €€ |
@@ -117,6 +117,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Mantas de Grazalema](https://www.mantasdegrazalema.com) | Mantas, ponchos y bufandas de lana tejidos en el telar del pueblo | Grazalema, Cádiz | €€€ |
 | [Mendi](https://www.escobasmendi.com/) | Escobas de mijo hechas a mano por cuatro generaciones | Valtierra, Navarra | € |
 | [Mestas](https://mestas.es) | Mantas de sofá de lana merina trashumante, 100% hechas en España | España | €€€ |
+| [Milagritos](https://milagritos.store) | Velas de soja y coco hechas a mano, con caja regalo | Barcelona | € |
 | [Palopalú](https://palopalu.com) | Juguetes de madera y objetos de decoración hechos a mano | Bilbao | €€ |
 | [Sierra de Lana](https://sierradelana.com/) | Edredones, lanas y piezas tejidas con lana autóctona de Cuenca | Laguna del Marquesado, Cuenca | €€€ |
 | [Teixidors](https://www.teixidors.com) | Mantas, plaids y fulares tejidos a mano en telar desde 1983 | Terrassa, Barcelona | €€€ |
@@ -142,6 +143,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Gardeniers](https://organic.gardeniers.es/) | Cremas y conservas ecológicas hechas por personas con discapacidad | Zaragoza | € |
 | [Ineffable Coffee](https://ineffablecoffee.com) | Café de especialidad de los campeones de tueste de España 2024 | Dos Hermanas, Sevilla | € |
 | [Karetta Maluca](https://karettamaluca.com) | Vino con causa, de agricultura ecológica: cada botella apoya un proyecto de conservación de fauna salvaje | Alicante | € |
+| [La Ciudad de la Miel](https://laciudaddelamiel.com/) | Miel cruda y de la Alcarria de apicultores de Horche desde 1942 | Horche, Guadalajara | € |
 | [La Despensa del Cano](https://despensaelcano.es/) | Jamones y embutidos de la Sierra de Aracena, directos del productor | Galaroza, Huelva | €€€ |
 | [Legumbres Espino](https://legumbresespino.com/) | Garbanzos, lentejas y alubias cultivados en su propia finca | Espino de la Orbada, Salamanca | € |
 | [Miradorio](https://miradorio.com) | Bodega familiar: vinos blancos de la costa cántabra y catas | Ruiloba, Cantabria | € |
