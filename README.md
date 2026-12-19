@@ -63,6 +63,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 | [Roca Mood](https://www.rocamood.com/) | Moda de mujer diseñada y producida en España con tejidos naturales. | Escalona, Toledo | €€€ |
 | [Romualda](https://romualda.es) | Sombreros reversibles con estampados pintados a mano | Madrid | €€ |
 | [Sutran Technology](https://sutrantechnology.com) | Camisetas y camisas antisudor y antiolor con tecnología patentada | Cabrera de Mar, Barcelona | €€ |
+| [Tiralahilacha](https://tiralahilacha.com/es) | Ropa sostenible y atemporal de algodón orgánico, lana y lino | Tàrrega, Lleida | €€€ |
 | [Tiwel](https://tiwel.es) | Ropa streetwear y casual con su icónico peón de ajedrez | San Fernando de Henares, Madrid | €€ |
 | [Vanó Studio](https://vano-studio.com) | Vestidos de ocasión de aire parisino, cosidos en un taller madrileño | Madrid | €€€ |
 | [Vocco](https://www.voccoatelier.com) | Bolsas de viaje de lino natural, diseñadas y cosidas a mano | Barcelona | €€€ |
@@ -247,6 +248,7 @@ Detrás de cada una de estas marcas hay alguien que madruga, que se la juega y q
 
 | Marca | Qué hacen | Origen | Precio |
 |---|---|---|---|
+| [Aletheia Acuarelas](https://www.aletheia-acuarelas.shop/) | Acuarelas veganas profesionales molidas a mano con pigmentos puros | Dos Hermanas, Sevilla | €€ |
 | [Alfonso Postigo](https://shop.alfonso-postigo.com/) | Collages originales hechos a mano con recortes fotográficos | Logroño, La Rioja | €€€ |
 | [Braggs](https://braggs3d.com/) | Boquillas personalizadas para instrumentos de viento impresas en 3D | Murcia | €€ |
 | [dLana](https://dlana.es) | Lana merina española para tejer, hilada en su propio taller | Arroyo de Cuéllar, Segovia | € |
