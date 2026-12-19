@@ -1822,6 +1822,26 @@
       "origen": "Soria",
       "precio": "€",
       "imagen": "img/senzia.jpg"
+    },
+    {
+      "id": "aletheia-acuarelas",
+      "nombre": "Aletheia Acuarelas",
+      "web": "https://www.aletheia-acuarelas.shop/",
+      "categoria": "Otros",
+      "descripcion": "Acuarelas veganas profesionales molidas a mano con pigmentos puros",
+      "origen": "Dos Hermanas, Sevilla",
+      "precio": "€€",
+      "imagen": "https://static.wixstatic.com/media/6ef321_5bddee2f7d4c4008be7cb1135ecfc8f2~mv2.jpeg/v1/fill/w_460,h_712,al_c,q_90,enc_avif,quality_auto/6ef321_5bddee2f7d4c4008be7cb1135ecfc8f2~mv2.jpeg"
+    },
+    {
+      "id": "tiralahilacha",
+      "nombre": "Tiralahilacha",
+      "web": "https://tiralahilacha.com/es",
+      "categoria": "Moda y complementos",
+      "descripcion": "Ropa sostenible y atemporal de algodón orgánico, lana y lino",
+      "origen": "Tàrrega, Lleida",
+      "precio": "€€€",
+      "imagen": "https://tiralahilacha.com/cdn/shop/files/portada_Jackets.jpg?v=1792075050&width=900"
     }
   ]
 }
